@@ -23,7 +23,7 @@ How Pennsylvania, Virginia, Ohio, Maryland, and Georgia regulate the businesses 
 - January 1, 2027: State and local government purchasers may begin applying Maryland's first upper payment limits (Jardiance, Ozempic), in effect since Dec. 21, 2026; required after January 1, 2028.
 - 2027 sessions: Virginia affordability board bills; Pennsylvania's HB 2797 on 340B.
 - July 1, 2027: Virginia's pass-through pricing requirement and Ohio's PBM license requirement take effect.
-- Pending: the full Fourth Circuit's rehearing of the challenge to Maryland's 340B contract pharmacy law.
+- Pending: the full Fourth Circuit's decision on the challenge to Maryland's 340B contract pharmacy law (Oct. 27, 2026 argument calendar).
 - Pending: Virginia's 340B work group report, due Nov. 1, 2026.
 - Pending: presidential action on H.R. 2290, which Congress passed in December 2026 and which would ban spread pricing by pharmacy benefit managers in Medicaid managed care.
 
