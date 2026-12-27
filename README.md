@@ -1,6 +1,6 @@
 # Who Sets the Price of a Prescription? How Five States Regulate the Drug Supply Chain
 
-How Pennsylvania, Virginia, Ohio, Maryland, and Georgia regulate the businesses between a drug's manufacturer and the patient: pharmacy benefit managers, drug prices, and 340B contract pharmacy arrangements. Current as of December 25, 2026.
+How Pennsylvania, Virginia, Ohio, Maryland, and Georgia regulate the businesses between a drug's manufacturer and the patient: pharmacy benefit managers, drug prices, and 340B contract pharmacy arrangements. Current as of December 27, 2026.
 
 **Interactive version:** [jphoebus.github.io/state-drug-supply-chain](https://jphoebus.github.io/state-drug-supply-chain/)
 
@@ -25,6 +25,7 @@ How Pennsylvania, Virginia, Ohio, Maryland, and Georgia regulate the businesses 
 - July 1, 2027: Virginia's pass-through pricing requirement and Ohio's PBM license requirement take effect.
 - Pending: the full Fourth Circuit's rehearing of the challenge to Maryland's 340B contract pharmacy law.
 - Pending: Virginia's 340B work group report, due Nov. 1, 2026.
+- Pending: presidential action on H.R. 2290, which Congress passed in December 2026 and which would ban spread pricing by pharmacy benefit managers in Medicaid managed care.
 
 The question I expect to shape the next cycle: whether states keep regulating the drug supply chain one link at a time, or start treating pricing across PBMs, manufacturers, and pharmacies as a single decision.
 
